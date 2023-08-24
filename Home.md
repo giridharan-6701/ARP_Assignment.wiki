@@ -108,3 +108,6 @@ From the Above Screenshot, the hexadecimal value of source address in the Ethern
 
 ### e. There is yet another computer on this network, as indicated by packet 6 – another ARP request. Why is there no ARP reply (sent in response to the ARP request in packet 6) in the packet trace?
 
+![image](https://github.com/giridharan-6701/ARP_Assignment/assets/94190302/6059ec08-b92d-4faf-8893-a221aec2b93e)
+
+From the Above Screenshot, For Packet 6 there is no ARP Reply because while analyzing the packet, the message is unicast **192.168.1.104** to **192.168.1.117**, Since our IP Address 192.168.1.105, The ARP Reply for the packet number 6 will be sent to 192.168.1.104.

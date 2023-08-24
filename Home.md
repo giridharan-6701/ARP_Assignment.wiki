@@ -1,6 +1,6 @@
-ARP_Assignment!
+### ARP PROTOCOL ASSIGNMENT
 
-# Use the provided pcap file (Arp) to answer the following questions.
+## Use the provided pcap file (Arp) to answer the following questions.
 
 ## 1. Answer the following questions based on the contents of the Ethernet frame containing the HTTP GET message.
 

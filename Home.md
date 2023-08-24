@@ -14,4 +14,5 @@ From the Above Screenshot, While Analyzing the HTTP /GET Packet transmitted from
 
 ![image](https://github.com/giridharan-6701/ARP_Assignment/assets/94190302/af11397e-42f9-440f-bdea-e6d2609d7450)
 
+From the Above Screenshot, While Analyzing the HTTP /GET Packet transmitted from computer to server, The Ethernet Address of computer is **00:06:25:da:af:73**.
 

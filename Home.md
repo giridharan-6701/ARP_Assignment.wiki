@@ -110,4 +110,4 @@ From the Above Screenshot, the hexadecimal value of source address in the Ethern
 
 ![image](https://github.com/giridharan-6701/ARP_Assignment/assets/94190302/6059ec08-b92d-4faf-8893-a221aec2b93e)
 
-From the Above Screenshot, For Packet 6 there is no ARP Reply because while analyzing the packet, the message is unicast **192.168.1.104** to **192.168.1.117**, Since our IP Address 192.168.1.105, The ARP Reply for the packet number 6 will be sent to 192.168.1.104.
+From the Above Screenshot, For Packet 6 there is no ARP Reply because while analyzing the packet, the message is unicast **192.168.1.104** to **192.168.1.117**, Since our IP Address 192.168.1.105, The ARP Reply for the packet number 6 will be sent to **192.168.1.104**.
